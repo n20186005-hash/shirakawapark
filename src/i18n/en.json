@@ -272,7 +272,7 @@
   },
   "footer": {
     "siteName": "Shirakawa Park",
-    "rights": "© 2026 Shirakawa Park — Independent non-profit visitor guide. All rights reserved.",
+    "rights": "© 2026 Shirakawa Park — Independent visitor guide. All rights reserved.",
     "legalLinksTitle": "Privacy & Terms",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
@@ -294,7 +294,7 @@
     "govtTourismUrl": "https://www.nagoya-info.jp/",
     "govtTourismLabel": "Nagoya / Aichi Official Tourism Portal",
     "imageCopyright": "Image rights: all photographs displayed on this website remain the property and copyright of their original photographers.",
-    "disclaimer": "This is an independent, non-profit visitor information project. We are not affiliated with any government body or official institution."
+    "disclaimer": "This is an independent visitor information project. We are not affiliated with any government body or official institution."
   },
   "privacy": {
     "title": "Privacy Policy",
@@ -328,7 +328,7 @@
       },
       {
         "heading": "2. Use of Service",
-        "content": "This website is an independent, non-profit visitor information project. The information provided is for general informational purposes only. You agree to use the site responsibly and lawfully."
+        "content": "This website is an independent visitor information project. The information provided is for general informational purposes only. You agree to use the site responsibly and lawfully."
       },
       {
         "heading": "3. Intellectual Property",
@@ -695,7 +695,7 @@
     "title": "Facilities & Services In and Around the Park",
     "subtitle": "Restrooms, parking, dining, lodging, shopping and charging — the practical details worth knowing before you visit.",
     "neutralTitle": "About our neutrality",
-    "neutral": "This is a non-profit educational guide. We do not recommend individual businesses; we only describe the types of facilities and how they are distributed. Prices, opening hours and availability change, so please check on-site signage when you visit.",
+    "neutral": "This is an independent educational guide. We do not recommend individual businesses; we only describe the types of facilities and how they are distributed. Prices, opening hours and availability change, so please check on-site signage when you visit.",
     "groups": [
       {
         "icon": "🚻",
